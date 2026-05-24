@@ -4,6 +4,7 @@ import { motion } from "framer-motion";
 import { BookOpen, CalendarDays, MessageCircle, Utensils, Wine } from "lucide-react";
 import Image from "next/image";
 
+
 const actionButtons = [
   {
     label: "Reservar Mesa",
@@ -63,23 +64,20 @@ export default function Hero() {
           EST. 1995 · MATURÍN, VENEZUELA
         </motion.p>
 
-        <motion.h1
+        <motion.div
           initial={{ opacity: 0, y: 18 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.2, duration: 0.7 }}
-          className="font-display text-7xl font-semibold uppercase tracking-[0.28em] text-cream-50 sm:text-8xl lg:text-9xl"
+          className="relative h-40 w-72 sm:h-48 sm:w-96 lg:h-56 lg:w-[440px]"
         >
-          Gigi&apos;s
-        </motion.h1>
-
-        <motion.p
-          initial={{ opacity: 0, y: 18 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.28, duration: 0.7 }}
-          className="mt-2 text-2xl italic tracking-[0.25em] text-cream-100/75 sm:text-3xl"
-        >
-          Ristorante
-        </motion.p>
+          <Image
+            src="/images/Logo gigis sin fondo.png"
+            alt="Gigi's Ristorante"
+            fill
+            className="object-contain"
+            priority
+          />
+        </motion.div>
 
         <motion.span
           initial={{ scaleX: 0 }}

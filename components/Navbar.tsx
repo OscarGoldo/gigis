@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useEffect, useState } from "react";
 
 export default function Navbar() {
@@ -21,11 +22,13 @@ export default function Navbar() {
       }`}
     >
       <div className="mx-auto flex max-w-7xl items-center px-5 py-4 sm:px-8">
-        <a href="#hero" className="flex items-center gap-3">
-          <span className="text-2xl font-display uppercase tracking-[0.35em] text-gold-400">
-            Gigi&apos;s
-          </span>
-          <span className="text-xs uppercase tracking-[0.45em] text-cream-200/80">Ristorante</span>
+        <a href="#hero" className="relative block h-10 w-28">
+          <Image
+            src="/images/Logo gigis sin fondo.png"
+            alt="Gigi's Ristorante"
+            fill
+            className="object-contain object-left"
+          />
         </a>
       </div>
     </header>
